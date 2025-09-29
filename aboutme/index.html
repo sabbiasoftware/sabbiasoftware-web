@@ -455,6 +455,64 @@
 
         <div class="container project-item" data-aos="fade-up" data-aos-delay="100">
           <div class="row">
+            <div class="col-lg-9">
+              <h1>Yearly weather</h1>
+              <p>Whenever I'm looking for a new running race I'm always wondering what is the typical weather like there. Looking up historical weather data on specific dates one-by-one is easy these days, but I haven't found a tool that can grab multiple years of data and present in once. Also, running races typically happen on xth Saturday or Sunday of a given month, which makes the lookup even more tedious. Hence I created this tool.</p>
+              <p>The app is publicly available at <a href="https://sabbiasoftware.github.io/yearlyweather">https://sabbiasoftware.github.io/yearlyweather</a>, featuring a simplistic responsive UI with small perks like dark mode or sharing a link to a specific stat.</p>
+              <p>Credits:</p>
+              <ul>
+                <li>Geocoding: <a href="https://photon.komoot.io">photon.komoot.io</a></li>
+                <li>Mapping: <a href="https://openstreetmap.org">openstreetmap.org</a></li>
+                <li>Weather: <a href="https://open-meteo.com">open-meteo.com</a></li>
+                <li>Favicon: <a href="https://www.flaticon.com/free-icons/clouds-and-sun" title="clouds and sun icons">Clouds and sun icons created by riajulislam - Flaticon</a></li>
+              </ul>
+              <p>Technologies:</p>
+              <ul>
+                <li>Vue.js</li>
+                <li>PrimeVue</li>
+                <li>Chart.js, vue-chartjs</li>
+              </ul>
+            </div>
+            
+            <div class="col-lg-3">
+              <div class="projects-slider swiper init-swiper">
+                <script type="application/json" class="swiper-config">
+                  {
+                    "slidesPerView": 1,
+                    "loop": true,
+                    "speed": 600,
+                    "autoplay": {
+                      "delay": 5000
+                    },
+                    "navigation": {
+                      "nextEl": ".swiper-button-next",
+                      "prevEl": ".swiper-button-prev"
+                    }
+                  }
+                </script>
+                
+                <div class="swiper-wrapper">
+                  <div class="featured-img-wrapper swiper-slide"><img src="assets/img/yearlyweather/yearlyweather01.png" class="featured-img" alt=""></div>
+                  <div class="featured-img-wrapper swiper-slide"><img src="assets/img/yearlyweather/yearlyweather02.png" class="featured-img" alt=""></div>
+                  <div class="featured-img-wrapper swiper-slide"><img src="assets/img/yearlyweather/yearlyweather03.png" class="featured-img" alt=""></div>
+                  <div class="featured-img-wrapper swiper-slide"><img src="assets/img/yearlyweather/yearlyweather04.png" class="featured-img" alt=""></div>
+                  <div class="featured-img-wrapper swiper-slide"><img src="assets/img/yearlyweather/yearlyweather05.png" class="featured-img" alt=""></div>
+                </div>
+                
+                <div class="swiper-navigation w-100 d-flex align-items-center justify-content-center">
+                  <div class="swiper-button-prev"></div>
+                  <div class="swiper-button-next"></div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+        <div class="container project-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="row">
             <div class="col-lg-10">
               <h1>Numodrillo</h1>
               <p>As I started to leverage my Italian during traveling I soon realized how slowly I am able to comprehend numbers, even though I know the rules. So I thought I need serious number drills and since I did not find existing tools, I created Numodrillo (pun intended).</p>
